@@ -29,7 +29,7 @@ To choose the right robot to buy, head over to [Buying supported robots](/pages/
 If you want to learn more about why I'm building Valetudo, the answer is actually pretty simple:<br/>
 When I was looking for a vacuum robot for myself, I didn't find anything that matched what I was looking for.<br/>
 Thus, in a brief moment of hubris, I thought to myself: "How hard can it be?".<br/>
-Now, more than seven years later, we're here, and I'm quite happy with how it turned out.
+Now, more than eight years later, we're here, and I'm quite happy with how it turned out.
 
 Valetudo is licensed under the Apache-2.0 open-source license, because you need to be able to know what your smart
 devices are doing and also alter (some parts of) it without being dependent on some vendor and/or third party.
@@ -92,7 +92,7 @@ even are differs.<br/>
 This at the end of the day is simply private property with free public access as a gift to everyone.
 
 When it comes to software development, _everyone_ has access to infinite plots of undeveloped land that they can claim at any time.
-Therefore, a garden being build with a specific vision does not take away the ability for anyone else to build their own garden with a different vision.
+Therefore, a garden being built with a specific vision does not take away the ability for anyone else to build their own garden with a different vision.
 
 ### Further questions?
 
